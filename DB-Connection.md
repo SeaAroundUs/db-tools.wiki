@@ -1,4 +1,4 @@
-# Main vs Source Connection
+# Main and Source Connection
 
 [update]
 
