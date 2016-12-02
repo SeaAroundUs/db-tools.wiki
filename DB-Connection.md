@@ -1,6 +1,13 @@
 # Main and Source Connection
 
-[update]
+The main and source connections allow information from one data base (source) to be 'pulled' to another data base (main). We allow pulls between data bases:
+
+| Source        | Main              |
+|:------------- |:------------------|
+| sau_int       | sau               |
+| sau_geo       | sau               |
+| sau_geo       | sau_int           |
+| sau_int       | merlin (postgres) | 
 
 # Credentials
 ### postgres servers (Port 5432)
