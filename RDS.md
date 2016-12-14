@@ -1,0 +1,35 @@
+# Setup
+
+* In the Command Prompt (CMD), change directory (cd) to the top directory of the db-tools repo: `cd <db-tools directory>`
+
+* Run: `python rds.py`
+
+* Enter the [credentials](https://github.com/SeaAroundUs/db-tools/wiki/DB-Connection) for the QA or production server and then press the Test Connection button.
+
+# Usage
+
+When you run massive updates on the cloud, it is critical to scale up the servers. The server can be scaled up via the Amazon Console method, but it is discouraged as one small mistake on the console can result in major problems. Instead, the RDS tool limits its user to __only__ scaling up/down the server.
+
+The total run time of processes is dependent on your own PC. However, without scaling the server, it will be a lot slower as the amount of concurrent threads that can be run will be limited. Also, if you hog resources (ex. from the production server), the public facing the www.seaaroundus.org site will be slow too. We need to run this in case some user happens to use the server extensively during your run.
+
+# Procedure
+
+* Press the refresh button to view the Current Instance Size.
+
+* In the Scale to box, select the target instance size and press Update.
+
+* Allow the server time to modify. You can click the Refresh button to see if the process has completed.
+
+* Scale the server back down when your task is complete.
+
+# Instance Sizes
+
+The current RDS tool limits its users to four instance sizes but more information can be found [here](http://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Concepts.DBInstanceClass.html). It is important to note that you **must always** remember to scale the server back to it's default instance type when your task is complete. Scaling the server can be very costly!
+
+| Instance Size | Note                  |
+|:------------- |:----------------------|
+| db.t2.large   | QA default setting    |
+| db.m4.large   | Prod default setting  |
+| db.m4.2xlarge | 8 concurrent threads  |
+| db.m4.4xlarge | 16 concurrent threads | 
+
