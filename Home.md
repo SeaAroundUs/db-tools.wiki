@@ -1,7 +1,7 @@
 Welcome to the db-tools wiki!
 
-- DB Connection
-- RDS
+- [DB Connection](https://github.com/SeaAroundUs/db-tools/wiki/DB-Connection)
+- [RDS](https://github.com/SeaAroundUs/db-tools/wiki/RDS)
 - Taxon Extent
 - Distribution
 - Allocation
@@ -10,5 +10,5 @@ Welcome to the db-tools wiki!
 - Aggregate
 - Cell Catch
 - Cache Data
-- SQL Processor
+- [SQL Processor](https://github.com/SeaAroundUs/db-tools/wiki/SQL-Processor)
 - Data Pump
