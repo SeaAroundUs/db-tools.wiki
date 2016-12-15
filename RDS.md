@@ -1,6 +1,14 @@
 # Setup
 
-* In the Command Prompt (CMD), change directory (cd) to the top directory of the db-tools repo: `cd <db-tools directory>`
+* In the Command Prompt (CMD), run `pip list` to see if you have the boto3 package. If you do not, run: `pip install boto3`
+
+* Change directory (cd) to your user directory: `cd C:\Users\name`
+
+* Create a new folder: `mkdir ".aws"`
+
+* In this directory, which may be hidden, create [config](https://github.com/SeaAroundUs/db-tools/blob/master/templates/config) and [credentials](https://github.com/SeaAroundUs/db-tools/blob/master/templates/credentials) files. Note that the Access Key ID and Secret Access Key need to be filled in for the config file.
+
+* Navigate to the top directory of the db-tools repo: `cd <db-tools directory>`
 
 * Run: `python rds.py`
 
