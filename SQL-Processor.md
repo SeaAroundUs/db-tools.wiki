@@ -10,11 +10,15 @@
 
 ### sql/refresh_matviews.sql
 
-- If during development any tables in the db are modified, we need to refresh the materialized views to pick up any changes.
+- If during development any tables in the db are modified, we need to refresh the materialized views to pick up any changes. This script refreshes all schemas and their corresponding matviews.
 
   - Materialized views are nothing more than views written as SQL queries to join data from one or more tables in the db. The difference between materialized views and a regular view is that the query is only run when you either first create the materialized view or when you refresh the view. In between refresh, the data is actually stored on disk.
 
   - We have a web UI that uses complex data. If we use a regular view, the web UI request will have to run query hitting many tables via complex joins on the fly. We put materialized views in place, because those complex queries will have been rendered into web-ready form already and stored in the materialized views.
+
+### sql/refresh_web_mv.sql
+
+- If during development any tables in the db are modified, we need to refresh the materialized views to pick up any changes. This script refreshes all the web, geo and allocation schemas and their corresponding matviews.
 
 ### sql/refresh_validation_result.sql
 
