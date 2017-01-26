@@ -8,6 +8,7 @@ The main connection pane is **always** required whereas the source connection pa
 | sau_geo       | sau               |
 | sau_geo       | sau_int           |
 | sau_int       | merlin (postgres) | 
+| merlin (SQL)  | sau | 
 
 # Credentials
 ### postgres servers (Port 5432)
