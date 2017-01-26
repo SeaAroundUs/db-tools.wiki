@@ -1,6 +1,6 @@
 # Main and Source Connection
 
-The main connection pane is **always** required whereas the source connection pane is required when using the Pull Data tab. The main and source connections allow information from one data base (source) to be 'pulled' to another data base (main). We allow pulls between data bases:
+The main connection pane is **always** required whereas the source connection pane is required when using the Pull Data tab. Information from one data base (source) is 'pulled' to another data base (main). We allow pulls between data bases:
 
 | Source        | Main              |
 |:------------- |:------------------|
