@@ -1,8 +1,10 @@
 # Setup
 
-The Pull Data tab allows for the transfer of data from Source DB to Main DB. See [DB Connection](https://github.com/SeaAroundUs/db-tools/wiki/DB-Connection) for connection settings.
+The Pull Data tab allows for the transfer of data from Source DB to Main DB. 
 
-Please also refer to [this page](https://github.com/SeaAroundUs/lore/wiki/Populate-Web-QA-DB-with-Merlin-Allocation-&-Prodution-Integration-DB-tables) for more detail.
+- See [DB Connection](https://github.com/SeaAroundUs/db-tools/wiki/DB-Connection) for viable connection settings.
+
+- Please also refer to [this page](https://github.com/SeaAroundUs/lore/wiki/Populate-Web-QA-DB-with-Merlin-Allocation-&-Prodution-Integration-DB-tables) for more detail on where in the allocation release pipeline this used.
 
 ## Integration DB Tables to Pull
 
