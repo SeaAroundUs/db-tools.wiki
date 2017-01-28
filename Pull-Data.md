@@ -6,7 +6,11 @@ The Pull Data tab allows for the transfer of data from Source DB to Main DB.
 
 - For more detail on where in the allocation release pipeline that this tool is used, please refer to [this page](https://github.com/SeaAroundUs/lore/wiki/Populate-Web-QA-DB-with-Merlin-Allocation-&-Prodution-Integration-DB-tables).
 
+- The pull tool is separated into two GUIs, you can opt to use the data_pump: run: `python data_pump.py`
+
 ## Integration DB Tables to Pull
+
+Navigate to your db-tools directory and run: `python pull_integration_data.py`
 
 | Source        | Main              |
 |:--------------|:------------------|
@@ -32,6 +36,8 @@ The Pull Data tab allows for the transfer of data from Source DB to Main DB.
 ---
 
 ## Allocation DB Tables to Pull
+
+Navigate to your db-tools directory and run: `python pull_allocation_data.py`
 
 | Source        | Main              |
 |:------------- |:------------------|
