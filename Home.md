@@ -5,7 +5,7 @@ Welcome to the db-tools wiki!
 - Taxon Extent
 - Distribution
 - Allocation
-- Pull Data
+- [Pull Data](https://github.com/SeaAroundUs/db-tools/wiki/Pull-Data)
 - Summarize
 - Aggregate
 - Cell Catch
