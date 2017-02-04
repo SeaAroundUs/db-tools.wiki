@@ -17,4 +17,5 @@ Please ensure that you have python and that all of its packages have been [insta
 
 ###Also See:
 
+- [How to create a shortcut to boot up db-tools](https://github.com/SeaAroundUs/db-tools/wiki/Quick-Start-in-Windows)
 - [How to set default parameters in the connection panes](https://github.com/SeaAroundUs/db-tools/wiki/Default-Parameters)
