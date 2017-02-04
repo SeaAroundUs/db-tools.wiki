@@ -14,3 +14,7 @@ Please ensure that you have python and that all of its packages have been [insta
 - Cache Data
 - [SQL Processor](https://github.com/SeaAroundUs/db-tools/wiki/SQL-Processor)
 - [Data Pump](https://github.com/SeaAroundUs/db-tools/wiki/Data-Pump)
+
+###Also See:
+
+- [How to set default parameters in the connection panes](https://github.com/SeaAroundUs/db-tools/wiki/Default-Parameters)
