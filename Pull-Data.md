@@ -12,13 +12,13 @@ The Pull Data tab allows for the transfer of data from Source DB to Main DB.
 
 Navigate to your db-tools directory and run: `python pull_integration_data.py`
 
-| Source        | Main              |
-|:--------------|:------------------|
-| sau_int       | sau               |
-| sau_geo       | sau               |
-| sau_geo       | sau_int           |
-| sau_int       | merlin (postgres) |
-| all dbs       | local             |
+| Source           | Main              |
+|:-----------------|:------------------|
+| sau_int          | sau               |
+| sau_geo          | sau               |
+| sau_geo          | sau_int           |
+| sau_int          | merlin (postgres) |
+| sau_int, sau_geo | local             |
 
 ---
 ###Note that the pull does not support sau_int to sau_int transfers. There is a Jenkins build that is used to pull Prod Integration DB data down to the QA Integration DB instance.
