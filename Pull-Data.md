@@ -17,7 +17,8 @@ Navigate to your db-tools directory and run: `python pull_integration_data.py`
 | sau_int       | sau               |
 | sau_geo       | sau               |
 | sau_geo       | sau_int           |
-| sau_int       | merlin (postgres) | 
+| sau_int       | merlin (postgres) |
+| all dbs       | local             |
 
 ---
 ###Note that the pull does not support sau_int to sau_int transfers. There is a Jenkins build that is used to pull Prod Integration DB data down to the QA Integration DB instance.
