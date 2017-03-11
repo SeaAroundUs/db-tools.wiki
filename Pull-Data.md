@@ -19,6 +19,10 @@ Navigate to your db-tools directory and run: `python pull_integration_data.py`
 | sau_geo       | sau_int           |
 | sau_int       | merlin (postgres) | 
 
+---
+###Note that the pull does not support sau_int to sau_int transfers. There is a Jenkins build that is used to pull Prod Integration DB data down to the QA Integration DB instance.
+---
+
 1) To get a list of the integration tables that can be pulled, click on the red button "Get list of integration tables to pull data down."
 
 - To modify this list, edit the populate_admin.sql files in the [integration-database](https://github.com/SeaAroundUs/integration-database/blob/master/populate_admin.sql) and in the [web-database](https://github.com/SeaAroundUs/web-database/blob/master/populate_admin.sql) and their corresponding admin.datatransfer_tables.
