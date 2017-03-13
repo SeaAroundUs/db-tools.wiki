@@ -1,6 +1,6 @@
 # Setup
 
-The Pull Data tab allows for the transfer of data from Source DB to Main DB. 
+The Pull Data tab allows for the transfer of data from Source DB to Main DB. The Main DB is your database instance whereas the source DB is where you pull data from.
 
 - For viable connection settings, see [DB Connection](https://github.com/SeaAroundUs/db-tools/wiki/DB-Connection).
 
@@ -55,5 +55,5 @@ Refer to the steps taken in "Integration DB Tables to Pull" as they are essentia
 ## Merlin (postgres)
 
 - Refer to the [merlin-database](https://github.com/SeaAroundUs/merlin-database/blob/master/populate_admin.sql)
-
+- Note that this pull feature is the same code that currently pulls 'sqlserver merlin' data down to the sau (web) database.
 
