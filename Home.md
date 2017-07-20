@@ -4,7 +4,7 @@ Please ensure that you have python and that all of its packages have been [insta
 
 - [DB Connection](https://github.com/SeaAroundUs/db-tools/wiki/DB-Connection)
 - [RDS](https://github.com/SeaAroundUs/db-tools/wiki/RDS)
-- Taxon Extent - Instructions currently found [here](https://github.com/SeaAroundUs/lore/wiki/The-Taxon-Extent-tool:-setup-and-tool-components)
+- [Taxon Extent](https://github.com/SeaAroundUs/db-tools/wiki/Taxon-Extent)
 - Distribution
 - Allocation
 - [Pull Data](https://github.com/SeaAroundUs/db-tools/wiki/Pull-Data)
