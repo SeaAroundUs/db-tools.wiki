@@ -1,3 +1,7 @@
+# Usage
+
+The SQL Processor tool allows its user to execute scripts found in the [sql directory](https://github.com/SeaAroundUs/db-tools/tree/master/sql).
+
 # Setup
 
 * In the Command Prompt (CMD), change directory (cd) to the top directory of the db-tools repo: ```cd <db-tools directory>```
