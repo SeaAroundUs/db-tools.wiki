@@ -1,6 +1,8 @@
-# Setup
+# Usage
 
-The Pull Data tab allows for the transfer of data from Source DB to Main DB. The Main DB is your database instance whereas the source DB is where you pull data from.
+The Pull Data tab permits the transfer of data from the Source DB to the Main DB. The Main DB is your database instance whereas the source DB is where you pull data from.
+
+# Setup
 
 - For viable connection settings, see [DB Connection](https://github.com/SeaAroundUs/db-tools/wiki/DB-Connection).
 
