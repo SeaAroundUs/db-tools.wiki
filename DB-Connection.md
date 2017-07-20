@@ -14,6 +14,12 @@ The main connection pane is **always** required whereas the source connection pa
 | sau_int       | merlin (postgres) | 
 | merlin (SQL)  | sau               | 
 
+---
+
+__Remember to click the "Test Connection" button to make sure you have established a proper connection.__
+
+---
+
 # Credentials
 ### postgres servers (Port 5432)
 
