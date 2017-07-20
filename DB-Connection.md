@@ -1,3 +1,7 @@
+# Usage
+
+The DB pane establishes a connection to a database, so that all tools that are subsequently executed will directly modify this database.
+
 # Main and Source Connection
 
 The main connection pane is **always** required whereas the source connection pane is required when using the Pull Data tab. Information from one data base (source) is 'pulled' to another data base (main). We allow pulls between data bases:
