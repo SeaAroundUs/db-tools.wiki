@@ -1,3 +1,9 @@
+# Usage
+
+When you run massive updates on the cloud, it is critical to scale up the servers. The server can be scaled up via the Amazon Console method, but it is discouraged as one small mistake on the console can result in major problems. Instead, the RDS tool limits its user to __only__ scaling up/down the server.
+
+The total run time of processes is dependent on your own PC. However, without scaling the server, it will be a lot slower as the amount of concurrent threads that can be run will be limited. Also, if you hog resources (ex. from the production server), the public facing the www.seaaroundus.org site will be slow too. We need to run this in case some user happens to use the server extensively during your run.
+
 # Setup
 
 * In the Command Prompt (CMD), run `pip list` to see if you have the boto3 package. If you do not, run: `pip install boto3`
@@ -13,12 +19,6 @@
 * Run: `python rds.py`
 
 * Enter the [credentials](https://github.com/SeaAroundUs/db-tools/wiki/DB-Connection) for the QA or production server and then press the Test Connection button.
-
-# Usage
-
-When you run massive updates on the cloud, it is critical to scale up the servers. The server can be scaled up via the Amazon Console method, but it is discouraged as one small mistake on the console can result in major problems. Instead, the RDS tool limits its user to __only__ scaling up/down the server.
-
-The total run time of processes is dependent on your own PC. However, without scaling the server, it will be a lot slower as the amount of concurrent threads that can be run will be limited. Also, if you hog resources (ex. from the production server), the public facing the www.seaaroundus.org site will be slow too. We need to run this in case some user happens to use the server extensively during your run.
 
 # Procedure
 
