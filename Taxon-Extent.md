@@ -49,7 +49,18 @@ The next thing you often have to do after uploading many (100+) new extents is t
 
 1. Create a backup of the taxon_extent and taxon_extent_rollup tables: `select * into log.taxon_extent_2017_07_20 from distribution.taxon_extent;` and `select * into log.taxon_extent_rollup_2017_07_20 from distribution.taxon_extent_rollup;`
 
-2. Remove all taxon extents that match the taxon extent rollups, and vice versa. Note you will need to populate the 'manual-override-list' in each query. To generate this list, you can run: `select string_agg(original_taxon_key::text, ',') from distribution.taxon_distribution_substitute where is_manual_override;`
+2. Before the actual taxon rollup, you will need to do a quick analysis. In the production int db, there is a function named master.taxon_functional_group_rollup_candidates which can be run for each level. It will output a list of taxa that you may want to review their fgi and suggest the one to use. Modify the functional groups accordingly before proceeding to the next step.
+
+```
+select * from master.taxon_functional_group_rollup_candidates(1);
+select * from master.taxon_functional_group_rollup_candidates(2);
+select * from master.taxon_functional_group_rollup_candidates(3);
+select * from master.taxon_functional_group_rollup_candidates(4);
+select * from master.taxon_functional_group_rollup_candidates(5);
+select * from master.taxon_functional_group_rollup_candidates(6);
+```
+
+3. Remove all taxon extents that match the taxon extent rollups, and vice versa. Note you will need to populate the 'manual-override-list' in each query. To generate this list, you can run: `select string_agg(original_taxon_key::text, ',') from distribution.taxon_distribution_substitute where is_manual_override;`
 
 * To remove the rows in the taxon extent table, run:
 
@@ -65,11 +76,11 @@ delete from distribution.taxon_extent e
 
 `delete from taxon_extent_rollup where taxon_key not in (<manual-override-list>)`
 
-3. Run a vacuum analyze on both tables: `vacuum analyze distribution.taxon_extent;` and `vacuum analyze distribution.taxon_extent_rollup;`
+4. Run a vacuum analyze on both tables: `vacuum analyze distribution.taxon_extent;` and `vacuum analyze distribution.taxon_extent_rollup;`
 
-4. Now we can begin the actual rollup process. Begin with the highest level and progress upwards onto the taxon hierarchy. Set 'Target Taxon Level' to 5 and press the 'Rollup Lower Level Extents' button.
+5. Now we can begin the actual rollup process. Begin with the highest level and progress upwards onto the taxon hierarchy. Set 'Target Taxon Level' to 5 and press the 'Rollup Lower Level Extents' button.
 
-5. Once the rollup has completed for that level, continue onto the the next level. Repeat this process all the way to level 1.
+6. Once the rollup has completed for that level, continue onto the the next level. Repeat this process all the way to level 1.
 
 # Other components of the Taxon Extent tool 
 
