@@ -1,6 +1,6 @@
-Welcome to the db-tools wiki!
+# Welcome to the db-tools wiki!
 
-Please ensure that you have python and that all of its packages have been [installed properly] (https://github.com/SeaAroundUs/lore/wiki/Python). This repository also comes with a requirements.txt file. To check if you packages are present and updated, run `pip install -r requirements.txt`.
+Please ensure that you have python and that all of its packages have been [installed properly](https://github.com/SeaAroundUs/lore/wiki/Python). To check if your packages are present and updated, run `pip install -r requirements.txt`.
 
 - [DB Connection](https://github.com/SeaAroundUs/db-tools/wiki/DB-Connection)
 - [RDS](https://github.com/SeaAroundUs/db-tools/wiki/RDS)
@@ -15,7 +15,7 @@ Please ensure that you have python and that all of its packages have been [insta
 - [SQL Processor](https://github.com/SeaAroundUs/db-tools/wiki/SQL-Processor)
 - [Data Pump](https://github.com/SeaAroundUs/db-tools/wiki/Data-Pump)
 
-###Also See:
+### Also See:
 
 - [How to create a shortcut to boot up db-tools](https://github.com/SeaAroundUs/db-tools/wiki/Quick-Start-in-Windows)
 - [How to set default parameters in the connection panes](https://github.com/SeaAroundUs/db-tools/wiki/Default-Parameters)
