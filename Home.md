@@ -5,7 +5,7 @@ Please ensure that you have python and that all of its packages have been [insta
 - [DB Connection](https://github.com/SeaAroundUs/db-tools/wiki/DB-Connection)
 - [RDS](https://github.com/SeaAroundUs/db-tools/wiki/RDS)
 - [Taxon Extent](https://github.com/SeaAroundUs/db-tools/wiki/Taxon-Extent)
-- Distribution
+- [Distribution](https://github.com/SeaAroundUs/db-tools/wiki/Distribution)
 - Allocation
 - [Pull Data](https://github.com/SeaAroundUs/db-tools/wiki/Pull-Data)
 - Summarize
