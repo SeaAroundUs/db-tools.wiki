@@ -4,7 +4,7 @@ The Pull Data tab allows for the transfer of data from Source DB to Main DB. The
 
 - For viable connection settings, see [DB Connection](https://github.com/SeaAroundUs/db-tools/wiki/DB-Connection).
 
-- For more detail on where in the allocation release pipeline that this tool is used, please refer to [this page](https://github.com/SeaAroundUs/lore/wiki/Populate-Web-QA-DB-with-Merlin-Allocation-&-Prodution-Integration-DB-tables).
+- For more detail on where in the allocation release pipeline that this tool is used, please refer to the [Populate Web QA page](https://github.com/SeaAroundUs/lore/wiki/Populate-Web-QA-DB-with-Merlin-Allocation-&-Prodution-Integration-DB-tables).
 
 - The pull tool is separated into two GUIs, so you can opt to use the data_pump which consolidates them: run: `python data_pump.py`
 
@@ -21,7 +21,7 @@ Navigate to your db-tools directory and run: `python pull_integration_data.py`
 | sau_int, sau_geo | local             |
 
 ---
-###Note that the pull does not support sau_int to sau_int transfers. There is a Jenkins build that is used to pull Prod Integration DB data down to the QA Integration DB instance.
+### Note that the pull does not support sau_int to sau_int transfers. There is a Jenkins build that is used to pull Prod Integration DB data down to the QA Integration DB instance.
 ---
 
 1) To get a list of the integration tables that can be pulled, click on the red button "Get list of integration tables to pull data down."
@@ -37,7 +37,7 @@ Navigate to your db-tools directory and run: `python pull_integration_data.py`
 5) Lastly, press the red button "Refresh all materialized views" updates the target physical data that is dependent on the source tables. Materialized views are updated when the "Pull all allocation" or "Pull all integrated" buttons are selected. However, in cases where only one or two tables are updated, then the refresh procedure has to be called to assure that physical data in views are updated. Note that the refresh procedure may slow the system down, considerably if many tables are being updated. Thus, care needs to be taken when opting to refresh.
 
 ---
-### Remember, always run execute the pull step for the GUI in this order: DROP -> PULL -> RESTORE
+### Remember, always execute the pull step for the GUI in this order: DROP -> PULL -> RESTORE
 ---
 
 ## Allocation DB Tables to Pull
