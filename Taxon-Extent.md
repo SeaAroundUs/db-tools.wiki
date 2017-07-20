@@ -1,0 +1,60 @@
+# Usage
+
+The Taxon Extent tool allows you to upload taxon extent shapefile polygons to the PROD database, roll-up taxon extents, simplify taxon extents, and extract taxon extents from the database.
+
+# Setup
+
+* In the Command Prompt (CMD), change directory (cd) to the top directory of the db-tools repo: `cd <db-tools directory>`
+
+* Run: `python taxon_extent.py`
+
+* Enter the [credentials](https://github.com/SeaAroundUs/db-tools/wiki/DB-Connection) for the QA or production server and then press the Test Connection button.
+
+__Note:__ It may be handy to have a folder called "ERRORS with Uploads", outside of your upload directory, and move any problem files there immediately. This is a good step if you have a lot going on and may forget to fix and re-upload those files. 
+
+# Uploading extents
+
+1. Under 'Taxon Extent Shape Input Directory' it should read: `taxon_extent_upload`. Your taxon extent shapefiles should be copied to the `C:\..\..\db-tools\taxon_extent_upload` directory to upload a new taxon extent to the database. 
+
+  - Remember the file convention: the name of the shapefile (and all associated GIS files) should be the taxon key, within a containing folder that is their taxon name. For example, if you were uploading an extent for the Great white shark, the `taxon_extent_upload` directory should contain a directory called `Carcharodon carcharias`, and within that directory should be `600751.shp`.
+
+2. Once the extents are copied to the taxon extent upload directory, press the 'Load Into DB' button to load all the extents into the database. 
+
+**Congrats!** You've uploaded your first extents to the database. Now get back to work and make some more!
+
+# Common uploading errors
+
+Once the program has finished running, you may receive some errors such as:
+1. "Taxon key 002000 not found in master.taxon"
+
+  - You most likely have either a typo either in your shapefile name or the taxon name in the shapefile containing folder. 
+
+2. "Unable to get geom for feature 342512. Was skipped.:
+
+  - There is an error with the shapefile itself. Check that you saved it as .shp; that the file is not corrupt; that the file is in fact a polygon and not a line or point.
+
+3. "Input extent for 690324 has 2 features. Only one feature is expected."
+
+  - This means that your shapefile has multiple features, as opposed to one feature with multiple parts. A good example of a multipart feature is [Hawaii](http://desktop.arcgis.com/en/arcmap/10.3/manage-data/creating-new-features/creating-a-multipart-line-or-a-multipart-polygon.htm): one feature (Hawaii), split up into multiple islands parts (Big Island, Maui, Oahu, etc.). Perhaps when you were adding a new area to your extent you accidentally selected "add feature" rather than "add part".
+
+  - A quick way to check this: if you use the "Select features by area or single click" tool in QGIS and click a piece of your shapefile, does the whole thing become highlighted in yellow, or only one chunk? If only one chunk is highlighted, you have multiple features.  
+
+  - To fix this, you may need to combine the multiple features together using the "Singleparts to Multipart" tool.
+
+    - In QGIS 2.18: `Vector > Geometry tools > Singleparts to Multipart`.
+
+# Taxon Rollup
+
+The next thing you often have to do after uploading many (100+) new extents is to preform a taxon extent rollup. In most cases, we only create taxon distributions at the species level. To get the distributions at a higher taxonomic rank, we "roll up" the distribution extents of lower ranks and combine them into one giant polygon, instead of manually creating distribution extents for the genus, family, order, etc. taxonomic ranks. 
+
+**_NEED TO WRITE DESCRIPTION ON TAXON ROLLUP TOOL. WHAT ARE THE 5 TARGET LEVELS?_**
+
+# Other components of the Taxon Extent tool 
+
+## Simplify Taxon Extent
+
+Sometimes, the distributions we use are much too vertex-heavy and the shapefile is needlessly complex. This is often the case if we use taxon distribution extents from IUCN along a heavily variable coastline such as Norway's. In this case, we can simplify the shapefile polygon with the **Simplify Taxon Extent** component of the Taxon Extent tool. Simply put in the taxon key of the species you want to simplify and click the "Simplify Taxon Extent" button.
+
+## Extract Taxon Extent
+
+If you want to download shapefile polygons for whatever reason, you can use the **Extract Taxon Extent** component of the Taxon Extent tool. To download shapefiles, enter the taxon key of the species whose polygon you want in the "Taxon Key" field; enter what directory you want the Tool to output the polygon to in the "Taxon Extent Shape Output Directory" field. Click "Extract Taxon Extent" to extract the polygon. 
