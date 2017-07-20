@@ -22,7 +22,7 @@ __Note:__ It may be handy to have a folder called "ERRORS with Uploads", outside
 
 **Congrats!** You've uploaded your first extents to the database. Now get back to work and make some more!
 
-# Common uploading errors
+## Common uploading errors
 
 Once the program has finished running, you may receive some errors such as:
 1. "Taxon key 002000 not found in master.taxon"
@@ -45,9 +45,31 @@ Once the program has finished running, you may receive some errors such as:
 
 # Taxon Rollup
 
-The next thing you often have to do after uploading many (100+) new extents is to preform a taxon extent rollup. In most cases, we only create taxon distributions at the species level. To get the distributions at a higher taxonomic rank, we "roll up" the distribution extents of lower ranks and combine them into one giant polygon, instead of manually creating distribution extents for the genus, family, order, etc. taxonomic ranks. 
+The next thing you often have to do after uploading many (100+) new extents is to preform a taxon extent rollup. In most cases, we only create taxon distributions at the species level-- all level 6 taxa are input extents that are loaded via the db-tools. To get the distributions at a higher taxonomic rank (1-5), we "roll up" the distribution extents of lower ranks and combine them into one giant polygon, instead of manually creating distribution extents for the genus, family, order, etc. taxonomic ranks. As you move up the pyramid, the rollup operation should have smaller number of taxons to rollup, so higher-level rollups take longer to run.
 
-**_NEED TO WRITE DESCRIPTION ON TAXON ROLLUP TOOL. WHAT ARE THE 5 TARGET LEVELS?_**
+1. Create a backup of the taxon_extent and taxon_extent_rollup tables: `select * into log.taxon_extent_2017_07_20 from distribution.taxon_extent;` and `select * into log.taxon_extent_rollup_2017_07_20 from distribution.taxon_extent_rollup;`
+
+2. Remove all taxon extents that match the taxon extent rollups, and vice versa. Note you will need to populate the 'manual-override-list' in each query. To generate this list, you can run: `select string_agg(original_taxon_key::text, ',') from distribution.taxon_distribution_substitute where is_manual_override;`
+
+* To remove the rows in the taxon extent table, run:
+
+```
+delete from distribution.taxon_extent e
+ using distribution.taxon_extent_rollup r
+ where not e.is_rolled_up 
+   and e.taxon_key not in (<manual-override-list>))
+   and e.taxon_key = r.taxon_key;
+```
+
+* To remove the rows in the taxon extent rollup table, run:
+
+`delete from taxon_extent_rollup where taxon_key not in (<manual-override-list>)`
+
+3. Run a vacuum analyze on both tables: `vacuum analyze distribution.taxon_extent;` and `vacuum analyze distribution.taxon_extent_rollup;`
+
+4. Now we can begin the actual rollup process. Begin with the highest level and progress upwards onto the taxon hierarchy. Set 'Target Taxon Level' to 5 and press the 'Rollup Lower Level Extents' button.
+
+5. Once the rollup has completed for that level, continue onto the the next level. Repeat this process all the way to level 1.
 
 # Other components of the Taxon Extent tool 
 
