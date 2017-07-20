@@ -1,6 +1,6 @@
 # Welcome to the db-tools wiki!
 
-Please ensure that you have python and that all of its packages have been [installed properly](https://github.com/SeaAroundUs/lore/wiki/Python). To check if your packages are present and updated, run `pip install -r requirements.txt`.
+Please ensure that you have python and that all of its packages have been [installed properly](https://github.com/SeaAroundUs/lore/wiki/Python). To ensure that your packages are present and updated, run `pip install -r requirements.txt` in the parent directory.
 
 - [DB Connection](https://github.com/SeaAroundUs/db-tools/wiki/DB-Connection)
 - [RDS](https://github.com/SeaAroundUs/db-tools/wiki/RDS)
