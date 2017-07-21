@@ -4,6 +4,8 @@ The SQL Processor tool allows its user to execute scripts found in the [sql dire
 
 # Setup
 
+* Please ensure that you have python and that all of its packages have been [installed properly](https://github.com/SeaAroundUs/lore/wiki/Python). To ensure that your packages are present and updated, run `pip install -r requirements.txt` in the parent directory.
+
 * In the Command Prompt (CMD), change directory (cd) to the top directory of the db-tools repo: ```cd <db-tools directory>```
 
 * Run: ```python sqlprocessor_gui.py```
