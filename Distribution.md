@@ -4,6 +4,8 @@ The distribution tool allows you to regenerate the distribution maps of species 
 
 # Setup
 
+* Please ensure that you have python and that all of its packages have been [installed properly](https://github.com/SeaAroundUs/lore/wiki/Python). To ensure that your packages are present and updated, run `pip install -r requirements.txt` in the parent directory.
+
 * Before utilizing this module, there are many important requirements that must be fulfilled:
 
 1. In order for this module to work correctly, you need to Pull the species-distribution repository. Once the pull is complete, in the Command Prompt (CMD), change directory (cd) to the top directory of the species-distribution repo `cd <species-distribution directory>` and run `python setup.py install` to re-install the package. Close and/or restart your distribution.py or data_pump.py modules if they are open to ensure you pick up the new code.
