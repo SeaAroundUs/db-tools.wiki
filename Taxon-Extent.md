@@ -67,14 +67,14 @@ select * from master.taxon_functional_group_rollup_candidates(6);
 ```
 delete from distribution.taxon_extent e
  using distribution.taxon_extent_rollup r
- where not e.is_rolled_up 
+ where e.is_rolled_up 
    and e.taxon_key not in (manual-override-list)
    and e.taxon_key = r.taxon_key;
 ```
 
 * To remove the rows in the taxon extent rollup table, run:
 
-`delete from taxon_extent_rollup where taxon_key not in (manual-override-list)`
+`delete from taxon_extent_rollup where taxon_key not in (manual-override-list);`
 
 4. Run a vacuum analyze on both tables: `vacuum analyze distribution.taxon_extent;` and `vacuum analyze distribution.taxon_extent_rollup;`
 
