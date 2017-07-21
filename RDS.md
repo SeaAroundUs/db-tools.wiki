@@ -6,6 +6,8 @@ The total run time of processes is dependent on your own PC. However, without sc
 
 # Setup
 
+* Please ensure that you have python and that all of its packages have been [installed properly](https://github.com/SeaAroundUs/lore/wiki/Python). To ensure that your packages are present and updated, run `pip install -r requirements.txt` in the parent directory.
+
 * In the Command Prompt (CMD), run `pip list` to see if you have the boto3 package. If you do not, run: `pip install boto3`
 
 * Change directory (cd) to your user directory: `cd C:\Users\name`
