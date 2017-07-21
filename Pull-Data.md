@@ -4,6 +4,8 @@ The Pull Data tab permits the transfer of data from the Source DB to the Main DB
 
 # Setup
 
+- Please ensure that you have python and that all of its packages have been [installed properly](https://github.com/SeaAroundUs/lore/wiki/Python). To ensure that your packages are present and updated, run `pip install -r requirements.txt` in the parent directory.
+
 - For viable connection settings, see [DB Connection](https://github.com/SeaAroundUs/db-tools/wiki/DB-Connection).
 
 - For more detail on where in the allocation release pipeline that this tool is used, please refer to the [Populate Web QA page](https://github.com/SeaAroundUs/lore/wiki/Populate-Web-QA-DB-with-Merlin-Allocation-&-Prodution-Integration-DB-tables).
