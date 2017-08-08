@@ -36,10 +36,10 @@ The total run time of processes is dependent on your own PC. However, without sc
 
 The current RDS tool limits its users to four instance sizes but more information can be found [here](http://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Concepts.DBInstanceClass.html). It is important to note that you **must always** remember to scale the server back to it's default instance type when your task is complete. Scaling the server can be very costly!
 
-| Instance Size | Note                  |
-|:------------- |:----------------------|
-| db.t2.large   | QA default setting    |
-| db.m4.large   | Prod default setting  |
-| db.m4.2xlarge | 8 concurrent threads  |
-| db.m4.4xlarge | 16 concurrent threads | 
+| Instance Size | Concurrent Threads | Default Instance |
+|:-------------:|:------------------:|:----------------:|
+| db.t2.large   | 2                  | QA               |
+| db.m4.large   | 4                  | Prod             |
+| db.m4.2xlarge | 8                  |                  |
+| db.m4.4xlarge | 16                 |                  |
 
