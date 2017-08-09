@@ -2,6 +2,8 @@
 
 Please ensure that you have python and that all of its packages have been [installed properly](https://github.com/SeaAroundUs/lore/wiki/Python). To ensure that your packages are present and updated, run `pip install -r requirements.txt` in the parent directory.
 
+There is also a list of [[SQL scripts|https://github.com/SeaAroundUs/db-tools/wiki/SQL-Files]] available.
+
 - [DB Connection](https://github.com/SeaAroundUs/db-tools/wiki/DB-Connection)
 - [RDS](https://github.com/SeaAroundUs/db-tools/wiki/RDS)
 - [Taxon Extent](https://github.com/SeaAroundUs/db-tools/wiki/Taxon-Extent)
