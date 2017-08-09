@@ -11,7 +11,7 @@ There is also a list of [[SQL scripts|https://github.com/SeaAroundUs/db-tools/wi
 - Allocation
 - [Pull Data](https://github.com/SeaAroundUs/db-tools/wiki/Pull-Data)
 - Summarize
-- Aggregate
+- [Aggregate](https://github.com/SeaAroundUs/db-tools/wiki/Aggregate)
 - Cell Catch
 - Cache Data
 - [SQL Processor](https://github.com/SeaAroundUs/db-tools/wiki/SQL-Processor)
