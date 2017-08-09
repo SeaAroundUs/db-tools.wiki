@@ -14,12 +14,6 @@ The SQL Processor tool allows its user to execute scripts found in the [sql dire
 
 # db_sqlfile
 
-### sql/insert_recon_catch_from_raw_catch.sql
-
-- Prior to the raw data being ingested into Merlin, we insert information into the recon.catch table-- a simplified table that organizes most of the information by ID only. An important note about this script is that it implements the substitute feature based on the distribution.taxon_distribution_substitute table.
-
-  - This script is used in step 3 of [[Stage 1: Preparing the recon.Catch table for export to the Allocation process|https://github.com/SeaAroundUs/lore/wiki/How-to-perform-an-Allocation-run#stage-1-preparing-the-reconcatch-table-for-export-to-the-allocation-process]]
-
 ### sql/refresh_matviews.sql
 
 - If during development any tables in the db are modified, we need to refresh the materialized views to pick up any changes. This script refreshes all schemas and their corresponding matviews.
