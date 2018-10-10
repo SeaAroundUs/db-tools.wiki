@@ -61,6 +61,12 @@ select * from master.taxon_functional_group_rollup_candidates(4);
 select * from master.taxon_functional_group_rollup_candidates(5);
 select * from master.taxon_functional_group_rollup_candidates(6);
 ```
+You can run the update script below.  
+```
+update master.taxon 
+set functional_group_id = 23
+where taxon_key in (list of taxon keys)
+```
 
 3. Remove all taxon extents that match the taxon extent rollups, and vice versa. Note you will need to populate the 'manual-override-list' in each query. To generate this list, you can run: `select string_agg(original_taxon_key::text, ',') from distribution.taxon_distribution_substitute where is_manual_override;`
 
