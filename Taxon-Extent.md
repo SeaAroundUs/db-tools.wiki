@@ -51,7 +51,7 @@ The next thing you often have to do after uploading many (100+) new extents is t
 
 1. Create a backup of the taxon_extent and taxon_extent_rollup tables: `select * into log.taxon_extent_2017_07_20 from distribution.taxon_extent;` and `select * into log.taxon_extent_rollup_2017_07_20 from distribution.taxon_extent_rollup;`
 
-2. Before the actual taxon rollup, you will need to do a quick analysis. In the production int db, there is a function named master.taxon_functional_group_rollup_candidates which can be run for each level. It will output a list of taxa that you may want to review their fgi and suggest the one to use. Modify the functional groups accordingly before proceeding to the next step.
+2. Before the actual taxon rollup, you will need to do a quick analysis. In the production int db, there is a function named master.taxon_functional_group_rollup_candidates which can be run for each level. (This function checks log.taxon_catalog, not sure why its the log.taxon_catalog and not master.taxon) It will output a list of taxa that you may want to review their fgi and suggest the one to use. Modify the functional groups accordingly before proceeding to the next step.
 
 ```
 select * from master.taxon_functional_group_rollup_candidates(1);
